@@ -2,7 +2,7 @@
   "personal": {
     "name": "Eugene Chekan",
     "title": "Software Engineer in Test",
-    "about": "Experienced Software Engineer in Test with 4+ years of expertise in test automation, embedded systems, and quality engineering. Passionate about building robust testing frameworks and automation solutions for complex IoT, healthcare, and telecommunications projects. Proven track record of implementing custom testing tools, enhancing CI/CD pipelines, and delivering high-quality software solutions across diverse technical domains. Self-motivated problem solver with strong analytical skills and a keen eye for detail.",
+    "about": "Software Engineer in Test with 5+ years of experience across IoT, healthcare, and financial systems. I build and maintain test automation frameworks, work close to the hardware when needed, and focus on tests that catch real problems — not just green pipelines. Lately I've been bringing AI into day-to-day testing work, from prompt-driven workflows to agent-assisted automation.",
     "email": "eugene.chekan@gmail.com",
     "phone": "+48452535418",
     "location": "Warsaw, Poland",
@@ -32,9 +32,20 @@
     {
       "language": "Russian",
       "level": "C2"
+    },
+    {
+      "language": "Polish",
+      "level": "B1"
     }
   ],
   "experience": [
+    {
+      "title": "Software Test Automation Engineer",
+      "company": "EPAM Systems (LSEG)",
+      "period": "Aug 2025 - now",
+      "description": "Develop and maintain test automation framework for client's system testing. Perform requirements analysis, test case design, and automated test execution using custom TAF supporting both cloud and on-premise environments. Provide test execution and system monitoring reporting.",
+      "technologies": ["Python", "Pytest", "AWS", "Boto3", "Redis", "TestRail", "GitLab", "JFrog", "AI Agentic workflow", "GitHub Copilot"]
+    },
     {
       "title": "Software Test Automation Engineer",
       "company": "EPAM Systems (Cigna Corporation)",
@@ -73,6 +84,10 @@
   ],
   "skills": [
     {
+      "category": "AI",
+      "items": ["Prompt Engineering", "Claude", "MCP", "RAG (theory)", "Claude Certified Architect Foundations", "GitHub Copilot", "AI Agentic Workflows"]
+    },
+    {
       "category": "Programming Languages",
       "items": ["Python", "Java", "Bash"]
     },
@@ -107,6 +122,12 @@
   ],
   "projects": [
     {
+      "title": "My Fit Notebook — Mobile",
+      "description": "Designed a local-first workout tracking app: offline-first data model, session flow with live notifications, and planned sync with a self-hosted web companion. Implementation was AI-assisted (Claude); focus was product design, architecture decisions, and iterative review.",
+      "technologies": ["Local-first design", "SQLite", "Product design", "AI-assisted development"]
+    },
+
+    {
       "title": "Backend for 'idre.me' dream-analysis web app.",
       "description": "Developed a backend for 'idre.me' dream-analysis web app. The app allows users to analyze their dreams and get insights into their subconscious.",
       "technologies": ["Python", "FastAPI", "MySQL", "SQLite", "SQLAlchemy", "Alembic", "Apache Web Server", "LangChain"]
@@ -133,4 +154,4 @@
     }
   ],
   "GDPR_consent": " I hereby give consent for the processing of my personal data included in my application for the purposes of the recruitment process in accordance with Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 (GDPR) and the Polish Data Protection Act of 10 May 2018 (Dz. U. 2018 poz. 1000, as amended). I understand that my personal data will be processed solely for the purposes of this recruitment process and, if necessary, future recruitment processes, with my additional consent. I acknowledge that I have the right to access, correct, or request the erasure of my data at any time, and I may withdraw my consent for the processing of my personal data without affecting the lawfulness of processing carried out before the withdrawal."
-} 
+}
