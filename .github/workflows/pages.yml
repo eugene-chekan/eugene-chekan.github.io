@@ -69,7 +69,6 @@ jobs:
           libpangoft2-1.0-0 \
           libfontconfig1 \
           libcairo2 \
-          libgdk-pixbuf2.0-0 \
           shared-mime-info
     
     - name: Install Python dependencies
