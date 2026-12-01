@@ -122,6 +122,12 @@
   ],
   "projects": [
     {
+      "title": "Znicz — Audiophile TUI Music Player",
+      "description": "Built a cross-platform audiophile music player in Rust with a terminal UI and a native MCP server, letting AI agents control the same live playback session as the TUI. Handles bit-perfect output, a SQLite-backed music library, radio streams, cover art, and Spotify control.",
+      "technologies": ["Rust", "Ratatui", "cpal", "SQLite", "MCP", "Spotify Web API"],
+      "link": "https://github.com/eugene-chekan/znicz"
+    },
+    {
       "title": "My Fit Notebook — Mobile",
       "description": "Designed a local-first workout tracking app: offline-first data model, session flow with live notifications, and planned sync with a self-hosted web companion. Implementation was AI-assisted (Claude); focus was product design, architecture decisions, and iterative review.",
       "technologies": ["Local-first design", "SQLite", "Product design", "AI-assisted development"]
